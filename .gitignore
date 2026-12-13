@@ -1,0 +1,15 @@
+# --- Not published: copyrighted / personal-study-only material -------------------------
+# Source PDFs and downloaded dumps (Goethe word lists, worksheets, Wiktionary + Tatoeba dumps)
+sources/
+# Personal word database built from those sources (the public demo uses data-demo/ instead)
+data/
+# Parsed intermediate files (contain the word lists above)
+pipeline/out/
+# English translations of the Goethe B1 example sentences
+pipeline/translations/
+
+# --- Build output / local state -------------------------------------------------------
+node_modules/
+__pycache__/
+*.pyc
+.claude/

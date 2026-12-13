@@ -1,0 +1,53 @@
+import type { Topic } from '../types'
+
+export const passiv: Topic = {
+  id: 'passiv',
+  title: 'Passiv',
+  en: 'The passive voice',
+  summary: 'werden + Partizip II · Präsens, Präteritum, Perfekt · mit Modalverb · von + Dativ',
+  lesson: [
+    { t: 'p', text: 'The passive puts the **action** in focus, not the person doing it. It is very common in news, instructions, and official texts (_Hier wird nicht geraucht._).' },
+    { t: 'p', text: 'Form: **werden** (conjugated) + **Partizip II** at the end.' },
+    { t: 'table', caption: 'Das Auto wird repariert.', head: ['Tense', 'Form', 'Example'], rows: [
+      ['Präsens', 'werden + PII', 'Das Auto **wird** repariert.'],
+      ['Präteritum', 'wurde + PII', 'Das Auto **wurde** repariert.'],
+      ['Perfekt', 'ist + PII + **worden**', 'Das Auto **ist** repariert **worden**.'],
+      ['mit Modalverb', 'Modalverb + PII + **werden**', 'Das Auto **muss** repariert **werden**.'],
+    ] },
+    { t: 'tip', text: 'In the Perfekt passive it\'s **worden**, not geworden: Das Haus ist 1990 gebaut worden.' },
+    { t: 'h', text: 'From active to passive' },
+    { t: 'p', text: 'The **Akkusativ object** of the active sentence becomes the **subject** (Nominativ). The original subject can be added with **von + Dativ** — but usually it\'s left out.' },
+    { t: 'ex', items: [
+      ['Der Mechaniker repariert **den Wagen**.', 'The mechanic is repairing the car. (active)'],
+      ['**Der Wagen** wird (vom Mechaniker) repariert.', 'The car is being repaired (by the mechanic). (passive)'],
+      ['Man spricht hier Deutsch. → Hier **wird** Deutsch **gesprochen**.', '„man“ sentences become passive without an agent.'],
+    ] },
+    { t: 'h', text: 'Verb forms of werden' },
+    { t: 'table', head: ['', 'Präsens', 'Präteritum'], rows: [
+      ['ich', 'werde', 'wurde'], ['du', 'wirst', 'wurdest'], ['er/sie/es', 'wird', 'wurde'],
+      ['wir', 'werden', 'wurden'], ['ihr', 'werdet', 'wurdet'], ['sie/Sie', 'werden', 'wurden'],
+    ] },
+    { t: 'h', text: 'Passive without a subject' },
+    { t: 'p', text: 'Verbs without an Akkusativ object can form an impersonal passive, often starting with _es_ or an adverb: **Am Sonntag wird nicht gearbeitet.** (_There\'s no work on Sundays._)' },
+  ],
+  exercises: [
+    { type: 'choice', q: 'Die Briefe ___ jeden Morgen verteilt.', options: ['wird', 'werden', 'wurde', 'worden'], answer: 1, en: 'The letters are delivered every morning.', explain: 'Plural subject (die Briefe) → werden.' },
+    { type: 'choice', q: 'Das Rathaus ___ im Jahr 1850 gebaut.', options: ['wird', 'wurde', 'worden', 'ist'], answer: 1, en: 'The town hall was built in 1850.', explain: 'Past (1850) → Präteritum: wurde.' },
+    { type: 'choice', q: 'Der Dieb ist gestern verhaftet ___.', options: ['geworden', 'worden', 'werden', 'wurde'], answer: 1, en: 'The thief was arrested yesterday.', explain: 'Perfekt passive → ist … worden.' },
+    { type: 'choice', q: 'Die Rechnung muss bis Freitag bezahlt ___.', options: ['werden', 'worden', 'wird', 'sein'], answer: 0, en: 'The invoice must be paid by Friday.', explain: 'Modal verb + PII + werden.' },
+    { type: 'choice', q: 'Das Paket wurde ___ Postboten gebracht.', options: ['von dem', 'vom', 'durch den', 'bei dem'], answer: 1, en: 'The parcel was brought by the postman.', explain: 'Agent → von + Dativ: von dem = vom.' },
+    { type: 'cloze', q: 'In der Schweiz ___ vier Sprachen gesprochen. (Präsens)', answers: ['werden'], en: 'Four languages are spoken in Switzerland.' },
+    { type: 'cloze', q: 'Die Fenster ___ gestern geputzt. (Präteritum)', answers: ['wurden'], en: 'The windows were cleaned yesterday.' },
+    { type: 'cloze', q: 'Der Brief wird morgen ___. (schicken)', answers: ['geschickt'], en: 'The letter will be sent tomorrow.' },
+    { type: 'cloze', q: 'Das Formular ist schon ___ worden. (ausfüllen)', answers: ['ausgefüllt'], en: 'The form has already been filled in.' },
+    { type: 'cloze', q: 'Hier darf nicht geraucht ___.', answers: ['werden'], en: 'Smoking is not allowed here.' },
+    { type: 'order', words: ['Die', 'Wohnung', 'wird', 'nächste', 'Woche', 'renoviert'], end: '.', en: 'The flat is being renovated next week.', explain: 'Partizip II at the end.' },
+    { type: 'order', words: ['Das', 'Essen', 'ist', 'schon', 'bestellt', 'worden'], end: '.', en: 'The food has already been ordered.' },
+    { type: 'order', words: ['Die', 'Prüfung', 'muss', 'gut', 'vorbereitet', 'werden'], end: '.', en: 'The exam has to be prepared well.' },
+    { type: 'transform', prompt: 'Man repariert die Heizung. (Passiv Präsens)', answers: ['Die Heizung wird repariert.'], en: 'The heating is being repaired.' },
+    { type: 'transform', prompt: 'Der Koch bereitete das Essen zu. (Passiv Präteritum, ohne „vom Koch“)', answers: ['Das Essen wurde zubereitet.'], en: 'The food was prepared.' },
+    { type: 'transform', prompt: 'Man hat die Straße gesperrt. (Passiv Perfekt)', answers: ['Die Straße ist gesperrt worden.'], en: 'The road has been closed.' },
+    { type: 'transform', prompt: 'Man muss die Tür abschließen. (Passiv mit Modalverb)', answers: ['Die Tür muss abgeschlossen werden.'], en: 'The door has to be locked.' },
+  ],
+  generators: ['passiv'],
+}

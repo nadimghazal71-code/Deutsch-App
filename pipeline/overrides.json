@@ -1,0 +1,613 @@
+{
+ "zu sein": {
+  "en": "to be closed / shut",
+  "pos": "verb",
+  "tatoeba": 60
+ },
+ "noch mal": {
+  "en": "once more, again",
+  "pos": "adv"
+ },
+ "erkältet": {
+  "en": "having a cold",
+  "pos": "adj"
+ },
+ "scheiden lassen": {
+  "en": "to get divorced",
+  "pos": "verb"
+ },
+ "irgendein": {
+  "en": "some, any (at all)",
+  "pos": "det"
+ },
+ "ein bisschen": {
+  "en": "a little, a bit",
+  "pos": "adv"
+ },
+ "untersagt": {
+  "en": "prohibited, forbidden",
+  "pos": "adj"
+ },
+ "verabredet": {
+  "en": "having an appointment / a date (with someone)",
+  "pos": "adj"
+ },
+ "Zutaten": {
+  "en": "ingredients",
+  "pos": "noun",
+  "article": "die",
+  "pluralOnly": true
+ },
+ "Hinweise": {
+  "en": "tip, hint, notice (pl. Hinweise)",
+  "pos": "noun",
+  "article": "der",
+  "de": "Hinweis",
+  "plural": "Hinweise"
+ },
+ "Rezeption/Reception": {
+  "en": "reception (desk)",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Rezeptionen"
+ },
+ "ausgebildet": {
+  "en": "trained, qualified",
+  "pos": "adj"
+ },
+ "Kenntnisse": {
+  "en": "knowledge, skills",
+  "pos": "noun",
+  "article": "die",
+  "pluralOnly": true
+ },
+ "geehrt": {
+  "en": "honoured; dear (in letters: Sehr geehrte …)",
+  "pos": "adj"
+ },
+ "Müllabfuhr": {
+  "en": "waste collection, refuse collection",
+  "pos": "noun",
+  "article": "die"
+ },
+ "Umtausch": {
+  "en": "exchange (of goods)",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Umtäusche"
+ },
+ "Abgase": {
+  "en": "exhaust fumes, emissions",
+  "pos": "noun",
+  "article": "die",
+  "pluralOnly": true
+ },
+ "Achtung!": {
+  "en": "Attention! Watch out!",
+  "pos": "intj"
+ },
+ "S-Bahn, -en": {
+  "en": "suburban / commuter train",
+  "pos": "noun",
+  "article": "die",
+  "plural": "S-Bahnen",
+  "de": "S-Bahn"
+ },
+ "bekannt geben": {
+  "en": "to announce",
+  "pos": "verb"
+ },
+ "bio(logisch)": {
+  "en": "organic (biological)",
+  "pos": "adj"
+ },
+ "chic/schick": {
+  "en": "chic, stylish",
+  "pos": "adj"
+ },
+ "Daten (Plural)": {
+  "en": "data",
+  "pos": "noun",
+  "article": "die",
+  "pluralOnly": true,
+  "de": "Daten"
+ },
+ "derselbe, dieselbe, dasselbe": {
+  "en": "the same (one)",
+  "pos": "pron"
+ },
+ "drin, drinnen": {
+  "en": "inside, in there",
+  "pos": "adv"
+ },
+ "ec-Karte/EC-Karte": {
+  "en": "debit card (EC card)",
+  "pos": "noun",
+  "article": "die",
+  "plural": "EC-Karten"
+ },
+ "entweder ... oder": {
+  "en": "either … or",
+  "pos": "conj"
+ },
+ "Erdgeschoss/ Ergeschoß": {
+  "en": "ground floor",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Erdgeschosse",
+  "de": "Erdgeschoss"
+ },
+ "Fantasie/Phantasie": {
+  "en": "imagination, fantasy",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Fantasien"
+ },
+ "festnehmen nimmt fest, nahm fest, hat festgenommen.": {
+  "en": "to arrest",
+  "pos": "verb",
+  "de": "festnehmen",
+  "verb": {
+   "pres3": "nimmt fest",
+   "prat": "nahm fest",
+   "aux": "hat",
+   "pp": "festgenommen",
+   "strong": true,
+   "separable": true
+  }
+ },
+ "etwas gefallen lassen": {
+  "en": "to put up with something",
+  "pos": "verb"
+ },
+ "gern/gerne": {
+  "en": "gladly, with pleasure (… mögen = to like)",
+  "pos": "adv"
+ },
+ "gießen, gießt, goss, gegossen": {
+  "en": "to water (plants); to pour",
+  "pos": "verb",
+  "de": "gießen",
+  "verb": {
+   "pres3": "gießt",
+   "prat": "goss",
+   "aux": "hat",
+   "pp": "gegossen",
+   "strong": true
+  }
+ },
+ "Golf, das Golfspiel": {
+  "en": "golf",
+  "pos": "noun",
+  "article": "das",
+  "de": "Golf"
+ },
+ "Hähnchen/Hühnchen": {
+  "en": "chicken (as food)",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Hähnchen"
+ },
+ "Hausfrau/der Hausmann": {
+  "en": "housewife / househusband",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Hausfrauen",
+  "de": "Hausfrau"
+ },
+ "(herunter-)fahren": {
+  "en": "to shut down (a computer); to drive down",
+  "pos": "verb",
+  "de": "herunterfahren"
+ },
+ "herzlich heute": {
+  "en": "warm, cordial",
+  "pos": "adj",
+  "de": "herzlich"
+ },
+ "(hinunter) runterwerfen": {
+  "en": "to throw down",
+  "pos": "verb",
+  "de": "runterwerfen"
+ },
+ "Intensivkurs": {
+  "en": "intensive course",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Intensivkurse"
+ },
+ "je … desto …": {
+  "en": "the … the … (je mehr, desto besser)",
+  "pos": "conj"
+ },
+ "jeder, jedes, jede": {
+  "en": "every, each",
+  "pos": "det"
+ },
+ "Kursleiter": {
+  "en": "course instructor",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Kursleiter",
+  "feminine": {
+   "lemma": "Kursleiterin",
+   "plural": "Kursleiterinnen"
+  }
+ },
+ "lange, lang": {
+  "en": "long, for a long time",
+  "pos": "adj"
+ },
+ "mehr (siehe auch viel)": {
+  "en": "more",
+  "pos": "adv",
+  "de": "mehr"
+ },
+ "meist-, die meisten": {
+  "en": "most, the most",
+  "pos": "det"
+ },
+ "meist(ens)": {
+  "en": "mostly, usually",
+  "pos": "adv"
+ },
+ "Mobilbox": {
+  "en": "voicemail",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Mobilboxen"
+ },
+ "Müesli/Müsli": {
+  "en": "muesli",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Müsli"
+ },
+ "nah(e)": {
+  "en": "near, close",
+  "pos": "adj"
+ },
+ "(Back-)Ofen": {
+  "en": "oven",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Öfen",
+  "de": "Ofen"
+ },
+ "oft/öfter": {
+  "en": "often / more often",
+  "pos": "adv"
+ },
+ "Öko- (ökologisch)": {
+  "en": "eco-, ecological",
+  "pos": "adj"
+ },
+ "(ein) paar": {
+  "en": "a few, a couple of",
+  "pos": "det"
+ },
+ "in Pension gehen/sein": {
+  "en": "to retire / be retired (A)",
+  "pos": "phrase"
+ },
+ "pensioniert werden/sein": {
+  "en": "to retire / be retired (CH)",
+  "pos": "phrase"
+ },
+ "Personalien": {
+  "en": "personal details",
+  "pos": "noun",
+  "article": "die",
+  "pluralOnly": true
+ },
+ "Personenstand": {
+  "en": "marital status",
+  "pos": "noun",
+  "article": "der"
+ },
+ "Phantasie/Fantasie": {
+  "en": "imagination, fantasy",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Phantasien"
+ },
+ "Portemonnaie/Portmonee": {
+  "en": "wallet, purse",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Portemonnaies"
+ },
+ "Profisportler": {
+  "en": "professional athlete",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Profisportler",
+  "feminine": {
+   "lemma": "Profisportlerin",
+   "plural": "Profisportlerinnen"
+  }
+ },
+ "Ratschlag, ¨-e": {
+  "en": "piece of advice",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Ratschläge",
+  "de": "Ratschlag"
+ },
+ "in Rente gehen/sein": {
+  "en": "to retire / be retired",
+  "pos": "phrase"
+ },
+ "(Schlag-)Sahne": {
+  "en": "(whipped) cream",
+  "pos": "noun",
+  "article": "die",
+  "de": "Sahne"
+ },
+ "Schreck(en)": {
+  "en": "fright, scare",
+  "pos": "noun",
+  "article": "der",
+  "de": "Schreck"
+ },
+ "Nord-/Ostsee": {
+  "en": "North Sea / Baltic Sea",
+  "pos": "noun",
+  "article": "die"
+ },
+ "Ski/Schi": {
+  "en": "ski",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Skier"
+ },
+ "Soße/Sauce": {
+  "en": "sauce, gravy",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Soßen"
+ },
+ "so viel/so viel wie": {
+  "en": "so much / as much as",
+  "pos": "phrase"
+ },
+ "sowohl … als auch": {
+  "en": "both … and",
+  "pos": "conj"
+ },
+ "Speise-/-speise, -n": {
+  "en": "food, dish (Speisekarte, Nachspeise)",
+  "pos": "affix"
+ },
+ "Stück/-stück": {
+  "en": "piece",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Stücke",
+  "de": "Stück"
+ },
+ "Tee ziehen lassen": {
+  "en": "to let tea steep",
+  "pos": "phrase"
+ },
+ "getrennt leben": {
+  "en": "to live separately (be separated)",
+  "pos": "phrase"
+ },
+ "um … zu": {
+  "en": "in order to",
+  "pos": "conj"
+ },
+ "Versichertenkarte": {
+  "en": "health insurance card",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Versichertenkarten"
+ },
+ "viel/viele": {
+  "en": "much / many",
+  "pos": "det"
+ },
+ "vorn, vorne": {
+  "en": "at the front",
+  "pos": "adv"
+ },
+ "welcher, welche, welches": {
+  "en": "which",
+  "pos": "det"
+ },
+ "wenig/wenige": {
+  "en": "little / few",
+  "pos": "det"
+ },
+ "wie viel(e)": {
+  "en": "how much / how many",
+  "pos": "phrase"
+ },
+ "Zahncreme/-pasta": {
+  "en": "toothpaste",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Zahncremes",
+  "de": "Zahncreme"
+ },
+ "Zeug/-zeug": {
+  "en": "stuff, things",
+  "pos": "noun",
+  "article": "das",
+  "de": "Zeug"
+ },
+ "Zinsen (nur Pl.)": {
+  "en": "interest (on money)",
+  "pos": "noun",
+  "article": "die",
+  "pluralOnly": true,
+  "de": "Zinsen"
+ },
+ "Früchte": {
+  "en": "fruit (CH)",
+  "pos": "noun",
+  "article": "die",
+  "pluralOnly": true
+ },
+ "Bancomat/Bankomat": {
+  "en": "cash machine, ATM (A, CH)",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Bancomaten"
+ },
+ "Bankomat-Karte": {
+  "en": "debit card (A)",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Bankomat-Karten"
+ },
+ "e-card": {
+  "en": "health insurance card (A)",
+  "pos": "noun",
+  "article": "die"
+ },
+ "Faschierte": {
+  "en": "minced meat (A)",
+  "pos": "noun",
+  "article": "das"
+ },
+ "Fasnacht": {
+  "en": "carnival (CH)",
+  "pos": "noun",
+  "article": "die"
+ },
+ "Führerausweis": {
+  "en": "driving licence (CH)",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Führerausweise"
+ },
+ "Glace/Glacé": {
+  "en": "ice cream (CH)",
+  "pos": "noun",
+  "article": "die",
+  "plural": "Glacen"
+ },
+ "Hend(e)l": {
+  "en": "chicken (as food, A)",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Hendl"
+ },
+ "(Schlag-)Obers": {
+  "en": "(whipped) cream (A)",
+  "pos": "noun",
+  "article": "das",
+  "de": "Obers"
+ },
+ "(Schlag-)Rahm": {
+  "en": "(whipped) cream (CH)",
+  "pos": "noun",
+  "article": "der",
+  "de": "Rahm"
+ },
+ "(Back-)Rohr": {
+  "en": "oven (A)",
+  "pos": "noun",
+  "article": "das",
+  "de": "Rohr"
+ },
+ "Serviceangestellte": {
+  "en": "waiter / waitress (CH)",
+  "pos": "noun",
+  "article": "der",
+  "plural": "Serviceangestellten"
+ },
+ "Zivilstand": {
+  "en": "marital status (CH)",
+  "pos": "noun",
+  "article": "der"
+ },
+ "Zvieri/Znüni": {
+  "en": "afternoon / morning snack (CH)",
+  "pos": "noun",
+  "article": "das"
+ },
+ "Prost": {
+  "en": "Cheers!",
+  "pos": "intj"
+ },
+ "Inlineskaten": {
+  "en": "inline skating",
+  "pos": "noun",
+  "article": "das"
+ },
+ "Chips": {
+  "en": "crisps, chips",
+  "pos": "noun",
+  "article": "die",
+  "pluralOnly": true
+ },
+ "Hostel": {
+  "en": "hostel",
+  "pos": "noun",
+  "article": "das",
+  "plural": "Hostels"
+ },
+ "NATO": {
+  "en": "NATO",
+  "pos": "noun",
+  "article": "die"
+ },
+ "Altöl": {
+  "en": "waste oil",
+  "pos": "noun",
+  "article": "das"
+ },
+ "Deutsche Demokratische Republik": {
+  "en": "German Democratic Republic (GDR)",
+  "pos": "noun",
+  "article": "die"
+ },
+ "Europäische Union": {
+  "en": "European Union",
+  "pos": "noun",
+  "article": "die"
+ },
+ "Sales Manager": {
+  "en": "sales manager",
+  "pos": "noun",
+  "article": "der"
+ },
+ "Übernachtung mit Frühstück": {
+  "en": "bed and breakfast",
+  "pos": "phrase"
+ },
+ "PS": {
+  "en": "horsepower (PS)",
+  "pos": "noun",
+  "article": "das"
+ },
+ "Versandkostenpauschale": {
+  "en": "flat shipping fee",
+  "pos": "noun",
+  "article": "die"
+ },
+ "Angestellte": {
+  "en": "employee"
+ },
+ "Angehörige": {
+  "en": "relative, family member"
+ },
+ "Studierende": {
+  "en": "student"
+ },
+ "Kranke": {
+  "en": "sick person, patient"
+ },
+ "Erwachsene": {
+  "en": "adult"
+ },
+ "Jugendliche": {
+  "en": "young person, teenager"
+ },
+ "sich": {
+  "en": "oneself, himself, herself, themselves (reflexive)"
+ }
+}

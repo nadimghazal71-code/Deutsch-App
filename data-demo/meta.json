@@ -1,0 +1,17 @@
+{
+ "built": "2026-12-13",
+ "demo": true,
+ "counts": {
+  "words": 2000,
+  "level_A1": 600,
+  "level_A2": 600,
+  "level_B1": 800,
+  "with_audio": 1998
+ },
+ "attribution": [
+  "Demo word list: the most frequent words in Tatoeba; levels are rough frequency bands, not an official CEFR list",
+  "Wiktionary data via kaikki.org (wiktextract), CC BY-SA 4.0",
+  "Example sentences from Tatoeba (tatoeba.org), CC BY 2.0 FR; via manythings.org",
+  "Audio from Wikimedia Commons (licenses per file)"
+ ]
+}

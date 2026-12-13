@@ -1,0 +1,57 @@
+import type { Topic } from '../types'
+
+export const adjektiv: Topic = {
+  id: 'adjektivdeklination',
+  title: 'Adjektivdeklination',
+  en: 'Adjective endings',
+  summary: 'nach der/die/das · nach ein/kein/mein · ohne Artikel · alle vier Kasus',
+  lesson: [
+    { t: 'p', text: 'An adjective **before a noun** needs an ending (_der **alte** Mann_). After the noun or after _sein_ it has none (_Der Mann ist **alt**_). The ending depends on **the article in front** — the rule: _the information about gender and case must appear once_. If the article already shows it, the adjective just adds **-e** or **-en**; if not, the adjective has to show it.' },
+    { t: 'h', text: '1. After der/die/das (and dieser, jeder, welcher, alle)' },
+    { t: 'table', caption: 'only -e or -en', head: ['', 'maskulin', 'feminin', 'neutral', 'Plural'], rows: [
+      ['Nom.', 'der alt**e** Mann', 'die jung**e** Frau', 'das klein**e** Kind', 'die neu**en** Autos'],
+      ['Akk.', 'den alt**en** Mann', 'die jung**e** Frau', 'das klein**e** Kind', 'die neu**en** Autos'],
+      ['Dat.', 'dem alt**en** Mann', 'der jung**en** Frau', 'dem klein**en** Kind', 'den neu**en** Autos'],
+      ['Gen.', 'des alt**en** Mannes', 'der jung**en** Frau', 'des klein**en** Kindes', 'der neu**en** Autos'],
+    ] },
+    { t: 'tip', text: 'Shortcut: **-e** only in the five "Nominativ-like" spots (Nom. sg. all genders + Akk. fem./neut.). Everything else is **-en**.' },
+    { t: 'h', text: '2. After ein/kein/mein/dein/unser …' },
+    { t: 'p', text: 'Same as above, except in the three places where **ein has no ending** (Nom. mask., Nom./Akk. neutral). There the adjective must show the gender: **-er** (maskulin) / **-es** (neutral).' },
+    { t: 'table', head: ['', 'maskulin', 'feminin', 'neutral', 'Plural (kein/mein)'], rows: [
+      ['Nom.', 'ein alt**er** Mann', 'eine jung**e** Frau', 'ein klein**es** Kind', 'keine neu**en** Autos'],
+      ['Akk.', 'einen alt**en** Mann', 'eine jung**e** Frau', 'ein klein**es** Kind', 'keine neu**en** Autos'],
+      ['Dat.', 'einem alt**en** Mann', 'einer jung**en** Frau', 'einem klein**en** Kind', 'keinen neu**en** Autos'],
+      ['Gen.', 'eines alt**en** Mannes', 'einer jung**en** Frau', 'eines klein**en** Kindes', 'keiner neu**en** Autos'],
+    ] },
+    { t: 'h', text: '3. Without an article' },
+    { t: 'p', text: 'No article → the adjective takes the **article\'s ending** itself (der → -er, das → -es, dem → -em …). Exception: Genitiv mask./neut. is **-en**.' },
+    { t: 'table', head: ['', 'maskulin', 'feminin', 'neutral', 'Plural'], rows: [
+      ['Nom.', 'heiß**er** Kaffee', 'frisch**e** Milch', 'kalt**es** Wasser', 'neu**e** Schuhe'],
+      ['Akk.', 'heiß**en** Kaffee', 'frisch**e** Milch', 'kalt**es** Wasser', 'neu**e** Schuhe'],
+      ['Dat.', 'mit heiß**em** Kaffee', 'mit frisch**er** Milch', 'mit kalt**em** Wasser', 'mit neu**en** Schuhen'],
+      ['Gen.', 'heiß**en** Kaffees', 'frisch**er** Milch', 'kalt**en** Wassers', 'neu**er** Schuhe'],
+    ] },
+    { t: 'ex', items: [
+      ['Ich trinke gern **kaltes** Wasser.', 'I like drinking cold water. (no article, neutral Akk.)'],
+      ['Wir wohnen in einem **alten** Haus.', 'We live in an old house. (ein, Dativ)'],
+      ['Hast du den **neuen** Film gesehen?', 'Have you seen the new film? (der, Akk. mask.)'],
+      ['Das ist ein **guter** Tipp.', 'That\'s a good tip. (ein, Nom. mask.)'],
+    ] },
+    { t: 'tip', text: 'Spelling changes: hoch → ein **hohes** Haus; dunkel → das **dunkle** Zimmer; teuer → ein **teures** Auto. Colours like lila, rosa, orange take no ending in standard German.' },
+  ],
+  exercises: [
+    { type: 'choice', q: 'Ich habe einen ___ Pullover gekauft.', options: ['warme', 'warmen', 'warmer', 'warmes'], answer: 1, en: 'I bought a warm pullover.', explain: 'einen (Akk. mask.) → -en.' },
+    { type: 'choice', q: 'Das ist ein sehr ___ Buch.', options: ['interessante', 'interessanten', 'interessanter', 'interessantes'], answer: 3, en: 'That\'s a very interesting book.', explain: 'ein + neutral (no ending on ein) → adjective shows it: -es.' },
+    { type: 'choice', q: 'Die ___ Kollegin heißt Sara.', options: ['neue', 'neuen', 'neuer', 'neues'], answer: 0, en: 'The new colleague is called Sara.', explain: 'die, Nom. fem. → -e.' },
+    { type: 'choice', q: 'Wir sprechen mit dem ___ Chef.', options: ['neue', 'neuen', 'neuem', 'neuer'], answer: 1, en: 'We\'re talking to the new boss.', explain: 'Dativ after der-word → -en.' },
+    { type: 'choice', q: 'Ich trinke morgens ___ Tee.', options: ['grüne', 'grünen', 'grüner', 'grünes'], answer: 1, en: 'I drink green tea in the morning.', explain: 'No article, Akk. mask. (der Tee → den) → -en.' },
+    { type: 'choice', q: 'Bei ___ Wetter bleiben wir zu Hause.', options: ['schlechte', 'schlechten', 'schlechtem', 'schlechtes'], answer: 2, en: 'In bad weather we stay at home.', explain: 'No article, Dativ neutral (dem) → -em.' },
+    { type: 'cloze', q: 'Er hat ein ___ Auto. (teuer)', answers: ['teures'], en: 'He has an expensive car.', explain: 'teuer loses its e: teur-es.' },
+    { type: 'cloze', q: 'Das ist der ___ Tag des Jahres. (heiß, Superlativ)', answers: ['heißeste'], en: 'That\'s the hottest day of the year.' },
+    { type: 'cloze', q: 'Wir wohnen in einer ___ Wohnung. (klein)', answers: ['kleinen'], en: 'We live in a small flat.' },
+    { type: 'cloze', q: 'Ich wünsche dir ein ___ Wochenende! (schön)', answers: ['schönes'], en: 'Have a nice weekend!' },
+    { type: 'cloze', q: 'Die Kinder spielen mit den ___ Hunden. (klein)', answers: ['kleinen'], en: 'The children are playing with the small dogs.' },
+    { type: 'cloze', q: 'Das Haus hat einen ___ Turm. (hoch)', answers: ['hohen'], en: 'The house has a tall tower.', explain: 'hoch → hoh-.' },
+  ],
+  generators: ['adjektiv'],
+}

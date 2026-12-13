@@ -1,0 +1,7 @@
+# Public portfolio demo: static files only (open-data word list, no login, no sync API).
+name = "deutsch-lernen-demo"
+compatibility_date = "2026-09-01"
+
+[assets]
+directory = "./dist-demo"
+not_found_handling = "single-page-application"

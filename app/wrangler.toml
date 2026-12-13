@@ -1,0 +1,19 @@
+# Private study app: static files + sync API in one Cloudflare Worker (protected by Cloudflare Access).
+name = "deutsch-lernen"
+main = "worker/index.ts"
+compatibility_date = "2026-09-01"
+preview_urls = false  # no per-version preview links (they would bypass Access)
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+[vars]
+ACCESS_TEAM_DOMAIN = "flat-snowflake-7137.cloudflareaccess.com"
+ACCESS_AUD = "8d516d7734e7591ad6417df1f5750cef37f6818addbe84ede648e937410012ed"
+
+[[kv_namespaces]]
+binding = "PROGRESS"
+id = "4d7e913a28334fe5aafefa1efbd56f62"  # KV namespace "deutsch-lernen-progress"

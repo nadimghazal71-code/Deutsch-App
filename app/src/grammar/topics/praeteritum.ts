@@ -1,0 +1,52 @@
+import type { Topic } from '../types'
+
+export const praeteritum: Topic = {
+  id: 'praeteritum',
+  title: 'Präteritum & Plusquamperfekt',
+  en: 'Simple past and past perfect',
+  summary: 'regelmäßig (-te), unregelmäßig (Stammwechsel), Mischverben · hatte/war + Partizip II',
+  lesson: [
+    { t: 'p', text: 'In speech, Germans (and especially Swiss Germans) mostly use the **Perfekt**. The **Präteritum** is the tense of **written** stories, reports and news — and even in speech it is normal for **sein, haben, werden, modal verbs** and _es gab_.' },
+    { t: 'h', text: 'Regular (weak) verbs: stem + -te' },
+    { t: 'table', caption: 'machen → mach-te', head: ['', 'ending', 'machen', 'arbeiten'], rows: [
+      ['ich', '-te', 'machte', 'arbeitete'], ['du', '-test', 'machtest', 'arbeitetest'], ['er/sie/es', '-te', 'machte', 'arbeitete'],
+      ['wir', '-ten', 'machten', 'arbeiteten'], ['ihr', '-tet', 'machtet', 'arbeitetet'], ['sie/Sie', '-ten', 'machten', 'arbeiteten'],
+    ] },
+    { t: 'tip', text: 'Stems ending in -t/-d (arbeiten, reden) add an extra **e**: arbeit**e**te.' },
+    { t: 'h', text: 'Irregular (strong) verbs: new stem, no -te' },
+    { t: 'p', text: 'The stem vowel changes, and **ich** and **er/sie/es** have no ending at all.' },
+    { t: 'table', caption: 'gehen → ging', head: ['', 'gehen', 'fahren', 'sein'], rows: [
+      ['ich', 'ging', 'fuhr', 'war'], ['du', 'gingst', 'fuhrst', 'warst'], ['er/sie/es', 'ging', 'fuhr', 'war'],
+      ['wir', 'gingen', 'fuhren', 'waren'], ['ihr', 'gingt', 'fuhrt', 'wart'], ['sie/Sie', 'gingen', 'fuhren', 'waren'],
+    ] },
+    { t: 'p', text: '**Mixed verbs** change the stem _and_ add -te: bringen → brachte, denken → dachte, kennen → kannte, wissen → wusste, rennen → rannte. Modal verbs lose their umlaut: können → konnte, müssen → musste.' },
+    { t: 'p', text: 'Separable verbs split as in the present: Der Zug **kam** pünktlich **an**.' },
+    { t: 'h', text: 'Plusquamperfekt: the past before the past' },
+    { t: 'p', text: '**hatte / war + Partizip II** — for an action that happened _before_ another past action. Often with **nachdem**.' },
+    { t: 'ex', items: [
+      ['Als ich am Bahnhof ankam, **war** der Zug schon **abgefahren**.', 'When I got to the station, the train had already left.'],
+      ['Nachdem sie gegessen **hatte**, ging sie ins Bett.', 'After she had eaten, she went to bed.'],
+      ['Ich **hatte** den Film schon **gesehen**.', 'I had already seen the film.'],
+    ] },
+    { t: 'tip', text: 'haben or sein? Exactly as in the Perfekt: movement/change of state (gehen, fahren, einschlafen) and sein, bleiben → **war**; everything else → **hatte**.' },
+  ],
+  exercises: [
+    { type: 'choice', q: 'Gestern ___ ich keine Zeit.', options: ['hatte', 'hat', 'hätte', 'habe'], answer: 0, en: 'Yesterday I had no time.' },
+    { type: 'choice', q: 'Als Kind ___ ich jeden Tag mit dem Velo zur Schule.', options: ['fahrte', 'fuhr', 'fährt', 'gefahren'], answer: 1, en: 'As a child I rode my bike to school every day.', explain: 'fahren is strong → fuhr (no -te).' },
+    { type: 'choice', q: 'Wir ___ den ganzen Abend.', options: ['redeten', 'redten', 'redeteten', 'gereden'], answer: 0, en: 'We talked all evening.', explain: 'reden: stem ends in -d → red-e-ten.' },
+    { type: 'choice', q: 'Ich ___ nicht, dass du kommst.', options: ['wisste', 'wusste', 'weißte', 'wüsste'], answer: 1, en: 'I didn\'t know you were coming.', explain: 'Mixed verb: wissen → wusste.' },
+    { type: 'choice', q: 'Als wir ankamen, ___ der Film schon begonnen.', options: ['war', 'hatte', 'hat', 'ist'], answer: 1, en: 'When we arrived, the film had already started.', explain: 'beginnen takes haben → hatte begonnen.' },
+    { type: 'choice', q: 'Nachdem er ins Büro gekommen ___, trank er einen Kaffee.', options: ['hatte', 'war', 'ist', 'wurde'], answer: 1, en: 'After he had come to the office, he drank a coffee.', explain: 'kommen takes sein → war gekommen.' },
+    { type: 'cloze', q: 'Letztes Jahr ___ wir in Italien. (sein)', answers: ['waren'], en: 'Last year we were in Italy.' },
+    { type: 'cloze', q: 'Er ___ mir ein Geschenk. (bringen)', answers: ['brachte'], en: 'He brought me a present.' },
+    { type: 'cloze', q: 'Du ___ sehr schnell. (laufen)', answers: ['liefst'], en: 'You ran very fast.' },
+    { type: 'cloze', q: 'Sie ___ gestern bis 20 Uhr. (arbeiten)', answers: ['arbeitete', 'arbeiteten'], en: 'She worked until 8 pm yesterday. (sie = she → arbeitete)' },
+    { type: 'cloze', q: 'Der Zug ___ um 9 Uhr an. (ankommen)', answers: ['kam'], en: 'The train arrived at 9.', explain: 'Separable verb: the prefix „an“ goes to the end, as in the present.' },
+    { type: 'cloze', q: 'Ich ___ den Schlüssel vergessen. (Plusquamperfekt)', answers: ['hatte'], en: 'I had forgotten the key.' },
+    { type: 'order', words: ['Als', 'ich', 'nach', 'Hause', 'kam,', 'waren', 'alle', 'schon', 'gegangen'], end: '.', en: 'When I came home, everyone had already left.' },
+    { type: 'order', words: ['Wir', 'standen', 'früh', 'auf', 'und', 'fuhren', 'in', 'die', 'Berge'], end: '.', en: 'We got up early and drove to the mountains.' },
+    { type: 'transform', prompt: 'Ich habe ihn gestern gesehen. (Präteritum)', answers: ['Ich sah ihn gestern.'], en: 'I saw him yesterday.' },
+    { type: 'transform', prompt: 'Wir sind nach Bern gefahren. (Plusquamperfekt)', answers: ['Wir waren nach Bern gefahren.'], en: 'We had driven to Bern.' },
+  ],
+  generators: ['praeteritum', 'plusquamperfekt'],
+}
